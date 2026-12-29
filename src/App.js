@@ -1,27 +1,27 @@
-import React from 'react'
-import Student from './Components/Student'
-
-function App() {
-  return (
-    <div>
-      <Student Name="Ajay" Department="CSE" CGPA="8.01"/>
-    </div>
-  )
-}
-
-export default App
-
 // import React from 'react'
-// import Employees from './Components/Employees'
+// import Student from './Components/Student'
 
 // function App() {
 //   return (
 //     <div>
-      
+//       <Student Name="Ajay" Department="CSE" CGPA="8.01"/>
 //     </div>
 //   )
 // }
 
 // export default App
+
+import React from 'react'
+import Employees from './Components/Employees'
+
+function App() {
+  return (
+    <div>
+      <Employees/>
+    </div>
+  )
+}
+
+export default App
 
 
